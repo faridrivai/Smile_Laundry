@@ -1,0 +1,41 @@
+name: smilelaundry_app
+description: "A new Flutter project."
+
+publish_to: 'none' 
+
+version: 1.0.0+1
+
+environment:
+  sdk: ^3.11.3
+
+dependencies:
+  flutter:
+    sdk: flutter
+  cupertino_icons: ^1.0.8
+  http: ^1.6.0
+  shared_preferences: ^2.5.5
+  image_picker: ^1.2.2
+  url_launcher: ^6.2.0
+  fl_chart: ^1.2.0
+  midtrans_sdk: ^1.2.0
+  geolocator: ^14.0.3
+  firebase_core: ^4.12.1
+  firebase_messaging: ^16.4.3
+
+dev_dependencies:
+  flutter_test:
+    sdk: flutter
+  flutter_lints: ^6.0.0
+  flutter_launcher_icons: ^0.13.1 # 🌟 Ini package buat bikin logonya 🌟
+
+# 🌟 CUKUP SATU KATA 'flutter:' SAJA DI BAWAH INI 🌟
+flutter:
+  uses-material-design: true
+  assets:
+    - assets/images/
+
+# 🌟 Konfigurasi untuk Logo Aplikasi 🌟
+flutter_icons:
+  android: true
+  ios: true
+  image_path: "assets/images/logo_smile_laundry.png" # ⚠️ Pastikan nama file sesuai dengan gambar lu
